@@ -3,16 +3,17 @@
 ## jos_fmns
 
 * id `int(11)`
-* Name `varchar(255)`
-* Group CN `varchar(255)`
-* Start date `date`
-* Stop date `date`
-* Application due date `date`
-* Application status `tinyint(1)`: 0 = Closed, 1 = Open
-* FMN Event ID `int(11)`
-* Application Event ID `int(11)`
-* Featured `tinyint(1)`: 0 = No, 1 = Yes
-* State `tinyint(1)`: 0 = Unpublished, 1 = Published
+* name `varchar(255)`
+* about `text`
+* group_cn `varchar(255)`
+* start_date `date`
+* stop_date `date`
+* app_due_date `date`
+* app_status `tinyint(1)`: 0 = Closed, 1 = Open
+* app_event_id `int(11)`
+* fmn_event_id `int(11)`
+* featured `tinyint(1)`: 0 = No, 1 = Yes
+* state `tinyint(1)`: 0 = Unpublished, 1 = Published
 
 ### Admin View
 
