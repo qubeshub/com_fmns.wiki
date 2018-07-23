@@ -8,9 +8,9 @@
 * group_cn `varchar(255)`
 * start_date `date`
 * stop_date `date`
-* app_due_date `date`
-* app_status `tinyint(1)`: 0 = Closed, 1 = Open
-* app_event_id `int(11)`
+* reg_due_date `date`
+* reg_status `tinyint(1)`: 0 = Closed, 1 = Open
+* reg_event_id `int(11)`
 * fmn_event_id `int(11)`
 * featured `tinyint(1)`: 0 = No, 1 = Yes
 * state `tinyint(1)`: 0 = Unpublished, 1 = Published
