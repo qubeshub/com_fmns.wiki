@@ -21,11 +21,11 @@ For Sponsors, Replicate Authors in Publications (rather than separate page, like
 
 See https://qubeshub.org/administrator/index.php?option=com_publications&controller=items&task=edit&id=713
 
-## jos_fmns_sponsors
+## jos_fmns_partner_sponsors
 
 * id `int(11)`
-* fmnid `int(11)`
-* sponsorid `int(11)`
+* fmn_id `int(11)`
+* partner_id `int(11)`
 
 # People
 
